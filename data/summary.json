@@ -1,25 +1,25 @@
 {
- "generatedAt": "2026-11-30",
+ "generatedAt": "2026-12-07",
  "latestSylius": "v2.3.3",
- "total": 811,
- "declared": 792,
+ "total": 813,
+ "declared": 794,
  "byStatus": {
-  "ready": 256,
+  "ready": 258,
   "replaced": 5,
   "prerelease": 15,
   "deprecated": 3,
-  "branch": 32,
-  "v1-only": 481
+  "branch": 33,
+  "v1-only": 480
  },
  "active": 406,
  "activeByStatus": {
   "ready": 249,
   "replaced": 3,
   "prerelease": 11,
-  "branch": 11,
-  "v1-only": 131,
+  "branch": 12,
+  "v1-only": 130,
   "deprecated": 1
  },
  "activeReadyPct": 61.3,
- "readyDownloadPct": 82
+ "readyDownloadPct": 81.3
 }
