@@ -1,25 +1,25 @@
 {
- "generatedAt": "2026-12-07",
- "latestSylius": "v2.3.3",
- "total": 813,
- "declared": 794,
+ "generatedAt": "2026-12-14",
+ "latestSylius": "v2.3.4",
+ "total": 816,
+ "declared": 796,
  "byStatus": {
-  "ready": 258,
+  "ready": 261,
   "replaced": 5,
-  "prerelease": 15,
+  "prerelease": 16,
   "deprecated": 3,
   "branch": 33,
-  "v1-only": 480
+  "v1-only": 478
  },
- "active": 406,
+ "active": 410,
  "activeByStatus": {
-  "ready": 249,
+  "ready": 253,
   "replaced": 3,
-  "prerelease": 11,
+  "prerelease": 12,
   "branch": 12,
-  "v1-only": 130,
+  "v1-only": 129,
   "deprecated": 1
  },
- "activeReadyPct": 61.3,
- "readyDownloadPct": 81.3
+ "activeReadyPct": 61.7,
+ "readyDownloadPct": 81.7
 }
